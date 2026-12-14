@@ -1,0 +1,20 @@
+# Секретные ключи и переменные окружения
+.env
+.env.*
+
+# Служебные файлы Python
+__pycache__/
+*.pyc
+
+# Системные файлы macOS
+.DS_Store
+
+# Локальные настройки VS Code
+.vscode/
+
+# Журналы и результаты работы программы
+events.jsonl
+events.csv
+events_test.jsonl
+1_events.jsonl
+backup_events.jsonl 
